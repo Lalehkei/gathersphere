@@ -1,0 +1,11 @@
+import { QueryClient } from '@tanstack/react-query'
+
+export const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      staleTime: 1000 * 60, // 1 minute — data considered fresh
+      gcTime: 1000 * 60 * 5, // 5 minutes — cache garbage collection (cacheTime in v4)
+      retry: 1,
+    },
+  },
+})

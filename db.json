@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "React Summit 2026",
+      "description": "The annual gathering for React developers worldwide. Three days of deep-dive talks on concurrent rendering, server components, and the future of the React ecosystem, with hands-on workshops led by core team members and community experts.",
+      "category": "Technology",
+      "date": "2026-07-15",
+      "time": "09:00 AM",
+      "location": "San Francisco, CA",
+      "image": "https://picsum.photos/seed/reactsummit/800/400",
+      "organizerName": "Tech Events Inc",
+      "ticketTypes": [
+        { "id": "1", "name": "General", "price": 99, "available": 100 },
+        { "id": "2", "name": "VIP", "price": 299, "available": 20 }
+      ],
+      "likes": 45,
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "Jazz & Blues Night",
+      "description": "An intimate evening celebrating the rich heritage of jazz and blues. World-renowned artists perform live in a stunning outdoor amphitheater, with food and craft cocktails available throughout the night.",
+      "category": "Music",
+      "date": "2026-06-05",
+      "time": "07:30 PM",
+      "location": "New Orleans, LA",
+      "image": "https://picsum.photos/seed/jazznight/800/400",
+      "organizerName": "SoundWave Productions",
+      "ticketTypes": [
+        { "id": "1", "name": "General Admission", "price": 45, "available": 200 },
+        { "id": "2", "name": "Front Row", "price": 120, "available": 30 }
+      ],
+      "likes": 67,
+      "featured": false
+    },
+    {
+      "id": "3",
+      "title": "NBA Summer League",
+      "description": "Watch tomorrow's NBA stars compete in the annual summer showcase. Draft picks and young talent face off in fast-paced, exciting basketball action across a packed multi-day schedule.",
+      "category": "Sports",
+      "date": "2026-07-08",
+      "time": "06:00 PM",
+      "location": "Las Vegas, NV",
+      "image": "https://picsum.photos/seed/summerleague/800/400",
+      "organizerName": "NBA Events",
+      "ticketTypes": [
+        { "id": "1", "name": "Standard", "price": 35, "available": 500 },
+        { "id": "2", "name": "Courtside", "price": 250, "available": 50 }
+      ],
+      "likes": 112,
+      "featured": true
+    },
+    {
+      "id": "4",
+      "title": "Modern Art Exhibition",
+      "description": "A curated collection of contemporary works from emerging and established artists across five continents. Explore sculpture, painting, digital art, and immersive installations in this expansive showcase.",
+      "category": "Arts",
+      "date": "2026-06-20",
+      "time": "10:00 AM",
+      "location": "New York, NY",
+      "image": "https://picsum.photos/seed/modernart/800/400",
+      "organizerName": "Art World Gallery",
+      "ticketTypes": [
+        { "id": "1", "name": "Admission", "price": 25, "available": 150 },
+        { "id": "2", "name": "VIP Tour", "price": 75, "available": 20 }
+      ],
+      "likes": 38,
+      "featured": false
+    },
+    {
+      "id": "5",
+      "title": "Cloud & DevOps Summit",
+      "description": "Deep dive into Kubernetes, serverless architectures, CI/CD pipelines, and platform engineering. Two days of hands-on labs and talks from engineers at top tech companies.",
+      "category": "Technology",
+      "date": "2026-08-02",
+      "time": "08:30 AM",
+      "location": "Seattle, WA",
+      "image": "https://picsum.photos/seed/devopssummit/800/400",
+      "organizerName": "CloudConf",
+      "ticketTypes": [
+        { "id": "1", "name": "General", "price": 199, "available": 80 },
+        { "id": "2", "name": "Workshop Pass", "price": 399, "available": 40 }
+      ],
+      "likes": 29,
+      "featured": false
+    },
+    {
+      "id": "6",
+      "title": "Open Air Music Festival",
+      "description": "Three stages, 30 artists, one epic weekend. Indie, electronic, and hip-hop acts converge for the summer's most anticipated festival, with food trucks and art installations throughout the grounds.",
+      "category": "Music",
+      "date": "2026-08-15",
+      "time": "12:00 PM",
+      "location": "Austin, TX",
+      "image": "https://picsum.photos/seed/openairfest/800/400",
+      "organizerName": "Live Nation",
+      "ticketTypes": [
+        { "id": "1", "name": "Day Pass", "price": 0, "available": 1000 },
+        { "id": "2", "name": "Weekend Pass", "price": 85, "available": 300 },
+        { "id": "3", "name": "VIP Weekend", "price": 175, "available": 60 }
+      ],
+      "likes": 203,
+      "featured": true
+    },
+    {
+      "id": "7",
+      "title": "Chicago Marathon 2026",
+      "description": "Run through the heart of Chicago in this iconic annual marathon. Whether you're a first-timer or seasoned racer, experience the thrill of crossing the finish line surrounded by thousands of cheering spectators.",
+      "category": "Sports",
+      "date": "2026-10-11",
+      "time": "07:00 AM",
+      "location": "Chicago, IL",
+      "image": "https://picsum.photos/seed/chicagomarathon/800/400",
+      "organizerName": "Chicago Events Authority",
+      "ticketTypes": [
+        { "id": "1", "name": "5K Entry", "price": 30, "available": 500 },
+        { "id": "2", "name": "Full Marathon", "price": 120, "available": 200 }
+      ],
+      "likes": 81,
+      "featured": false
+    },
+    {
+      "id": "8",
+      "title": "Photography Masterclass",
+      "description": "Learn composition, lighting, and post-processing from award-winning photographers. Limited to 20 participants for personalized, hands-on instruction across a full weekend.",
+      "category": "Arts",
+      "date": "2026-06-28",
+      "time": "09:00 AM",
+      "location": "Portland, OR",
+      "image": "https://picsum.photos/seed/photoclass/800/400",
+      "organizerName": "Aperture School",
+      "ticketTypes": [
+        { "id": "1", "name": "Workshop Seat", "price": 0, "available": 20 }
+      ],
+      "likes": 14,
+      "featured": false
+    }
+  ],
+  "reviews": [
+    { "id": "1", "eventId": "1", "userName": "Sara K.", "rating": 5, "comment": "Best conference I've attended in years. Incredible speaker lineup." },
+    { "id": "2", "eventId": "1", "userName": "Marcus T.", "rating": 4, "comment": "Great content, venue was a bit cramped during peak hours." },
+    { "id": "3", "eventId": "2", "userName": "Elena R.", "rating": 5, "comment": "Magical atmosphere, the band exceeded expectations." },
+    { "id": "4", "eventId": "6", "userName": "Jamal P.", "rating": 5, "comment": "Festival of the summer, hands down. Will be back next year." }
+  ],
+  "recommendations": [
+    { "id": "1", "eventId": "1", "title": "Cloud & DevOps Summit", "relatedEventId": "5" },
+    { "id": "2", "eventId": "2", "title": "Open Air Music Festival", "relatedEventId": "6" }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": "user1",
+      "eventId": "1",
+      "eventTitle": "React Summit 2026",
+      "eventDate": "2026-07-15",
+      "tickets": [{ "type": "General", "quantity": 2, "price": 99 }],
+      "attendees": [
+        { "name": "John Doe", "email": "john@example.com", "phone": "1234567890" }
+      ],
+      "totalAmount": 198,
+      "status": "confirmed",
+      "bookingDate": "2026-02-01T10:30:00Z",
+      "referenceNumber": "BK123456"
+    }
+  ],
+  "users": [
+    {
+      "id": "user1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "preferences": { "theme": "dark" },
+      "favoriteEvents": ["1", "3"]
+    }
+  ]
+}
