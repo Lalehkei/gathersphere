@@ -20,7 +20,7 @@ A React event management app built with React Router data APIs, TanStack Query, 
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gathersphere.git
+git clone https://github.com/Lalehkei/gathersphere.git
 cd gathersphere
 npm install
 ```
